@@ -91,6 +91,7 @@
 
 ## C 
 
+- [Genymobile/scrcpy](https://github.com/Genymobile/scrcpy) - Display and control your Android device
 - [86Box/86Box](https://github.com/86Box/86Box) - Emulator of x86-based machines.
 - [anetonline/ANetPRISM](https://github.com/anetonline/ANetPRISM) - BBS Door Game - The Hueless King has drunk the color out of the world. Match gems to wake their light and turn it on the creatures guarding each gray region, one battle at a time.
 - [HandBrake/HandBrake](https://github.com/HandBrake/HandBrake) - HandBrake's development repository
